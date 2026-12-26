@@ -1,0 +1,26 @@
+name: Save new posts
+on:
+  schedule:
+    - cron: "2-57/5 * * * *"      # every 5 minutes; GitHub often runs it later than that
+  workflow_dispatch:              # the "Run workflow" button
+  push:
+    paths: [channels.txt, watch.py]
+permissions:
+  contents: write                 # only to save the posts in this repository
+concurrency:
+  group: watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 watch.py
+      - run: |
+          git config user.name "signal-watch"
+          git config user.email "signal-watch@users.noreply.github.com"
+          git add posts
+          git diff --cached --quiet && exit 0
+          git commit -qm "Posts of $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase
+          git push -q
