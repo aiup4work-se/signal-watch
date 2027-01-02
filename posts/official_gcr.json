@@ -796,7 +796,8 @@
 "seen": 1798835326,
 "edited": false
 }
-]
+],
+"gone": 1798877128
 },
 "103683": {
 "posted": 1798832075.0,
@@ -805,6 +806,40 @@
 {
 "text": "50",
 "seen": 1798835326,
+"edited": false
+}
+],
+"gone": 1798877128
+},
+"103686": {
+"posted": 1798865942.0,
+"reply": null,
+"versions": [
+{
+"text": "Coin #US/USDT\n\nPosition: LONG \n\nLeverage:  Cross 20×\n\nEntries:  0.00280 - 0.00270\n\nTargets: 🎯 0.00292, 0.00316, 0.00345\n\nStop Loss: 0.00260\n\n📌 Published by @Liam_Ricardo1",
+"seen": 1798877128,
+"edited": false
+}
+]
+},
+"103689": {
+"posted": 1798867571.0,
+"reply": 103686,
+"versions": [
+{
+"text": "🚀 22 Minutes. One Signal. Massive Profits! 💸\n\n#US/USDT Take-Profit target 1 ✅\nProfit: 119.7612% 📈\nPeriod: 22 min ⏰\n\n☄️GCR — Precision That Speaks Through Results! 😵�",
+"seen": 1798877128,
+"edited": false
+}
+]
+},
+"103692": {
+"posted": 1798874062.0,
+"reply": null,
+"versions": [
+{
+"text": "Coin #BICO/USDT\n\nPosition: LONG \n\nLeverage:  Cross 20×\n\nEntries:  0.00925 - 0.00900\n\nTargets: 🎯 0.00955, 0.00997, 0.01050\n\nStop Loss: 0.00875\n\n📌 Published by @Liam_Ricardo1",
+"seen": 1798877128,
 "edited": false
 }
 ]
